@@ -1,3 +1,3 @@
-Links to other pages
-Over here
-Relevant content
+* Links to other pages
+* Over here
+* Relevant content
